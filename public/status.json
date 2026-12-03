@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-02T13:54:26.712Z",
-  "checkedDate": "2026-12-01",
+  "lastRunAt": "2026-12-03T16:06:49.998Z",
+  "checkedDate": "2026-12-02",
   "baselineDate": "2026-05-11",
   "timezone": "America/Toronto",
   "runTimeEt": "19:55",
@@ -9,26 +9,26 @@
     "Canvas",
     "Instructure"
   ],
-  "runCount": 178,
+  "runCount": 179,
   "matchesSent": 0,
   "sourceStatus": [
     {
       "name": "Krebs on Security",
       "ok": true,
       "checked": 10,
-      "datedToday": 0
+      "datedToday": 1
     },
     {
       "name": "BleepingComputer",
       "ok": true,
       "checked": 15,
-      "datedToday": 11
+      "datedToday": 8
     },
     {
       "name": "The Record",
       "ok": true,
       "checked": 5,
-      "datedToday": 4
+      "datedToday": 3
     },
     {
       "name": "EdScoop",
@@ -46,7 +46,7 @@
       "name": "Dark Reading",
       "ok": true,
       "checked": 50,
-      "datedToday": 3
+      "datedToday": 4
     }
   ],
   "matchedArticles": []
