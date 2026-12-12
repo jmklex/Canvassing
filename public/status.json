@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-11T03:08:19.074Z",
-  "checkedDate": "2026-12-10",
+  "lastRunAt": "2026-12-12T10:10:59.371Z",
+  "checkedDate": "2026-12-11",
   "baselineDate": "2026-05-11",
   "timezone": "America/Toronto",
   "runTimeEt": "19:55",
@@ -9,20 +9,20 @@
     "Canvas",
     "Instructure"
   ],
-  "runCount": 187,
-  "matchesSent": 1,
+  "runCount": 188,
+  "matchesSent": 0,
   "sourceStatus": [
     {
       "name": "Krebs on Security",
       "ok": true,
       "checked": 10,
-      "datedToday": 0
+      "datedToday": 1
     },
     {
       "name": "BleepingComputer",
       "ok": true,
       "checked": 15,
-      "datedToday": 14
+      "datedToday": 11
     },
     {
       "name": "The Record",
@@ -46,18 +46,8 @@
       "name": "Dark Reading",
       "ok": true,
       "checked": 50,
-      "datedToday": 5
+      "datedToday": 3
     }
   ],
-  "matchedArticles": [
-    {
-      "source": "BleepingComputer",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "publishedAt": "2026-12-10T19:39:59.000Z",
-      "matchedTerms": [
-        "ShinyHunters"
-      ]
-    }
-  ]
+  "matchedArticles": []
 }
