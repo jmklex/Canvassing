@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-22T01:40:01.666Z",
-  "checkedDate": "2026-12-21",
+  "lastRunAt": "2026-12-23T06:37:58.725Z",
+  "checkedDate": "2026-12-22",
   "baselineDate": "2026-05-11",
   "timezone": "America/Toronto",
   "runTimeEt": "19:55",
@@ -9,26 +9,26 @@
     "Canvas",
     "Instructure"
   ],
-  "runCount": 198,
+  "runCount": 199,
   "matchesSent": 2,
   "sourceStatus": [
     {
       "name": "Krebs on Security",
       "ok": true,
       "checked": 10,
-      "datedToday": 1
+      "datedToday": 0
     },
     {
       "name": "BleepingComputer",
       "ok": true,
       "checked": 15,
-      "datedToday": 8
+      "datedToday": 9
     },
     {
       "name": "The Record",
       "ok": true,
       "checked": 5,
-      "datedToday": 4
+      "datedToday": 5
     },
     {
       "name": "EdScoop",
@@ -46,24 +46,24 @@
       "name": "Dark Reading",
       "ok": true,
       "checked": 50,
-      "datedToday": 7
+      "datedToday": 2
     }
   ],
   "matchedArticles": [
     {
-      "source": "Krebs on Security",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "publishedAt": "2026-12-21T23:05:56.000Z",
+      "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "publishedAt": "2026-12-22T09:01:11.000Z",
       "matchedTerms": [
         "ShinyHunters"
       ]
     },
     {
-      "source": "The Record",
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "publishedAt": "2026-12-21T21:20:00.000Z",
+      "source": "Dark Reading",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "publishedAt": "2026-12-22T22:27:55.000Z",
       "matchedTerms": [
         "ShinyHunters"
       ]
